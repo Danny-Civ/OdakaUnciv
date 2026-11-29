@@ -17,5 +17,23 @@
         "quote": "O conhecimento oculto revela caminhos que a ciência comum ainda não alcançou."
       }
     ]
+  },
+  {
+    "columnNumber": 6,
+    "era": "Middle ages",
+    "techCost": 210,
+    "buildingCost": 200,
+    "wonderCost": 360,
+    "techs": [
+      {
+        "name": "Magia Armada",
+        "row": 7,
+        "prerequisites": [
+          "Civil Cervice",
+          "Arcanismo"
+        ],
+        "quote": "O conhecimento oculto usado para a guerra é algo que o homem mais deseja."
+      }
+    ]
   }
 ]
