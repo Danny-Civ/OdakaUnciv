@@ -197,5 +197,22 @@
         "text":"Piratas contratados pelo Império para protegerem as águas de Odaka, e, destruir a de seus inimigos."
       }
     ]
+  },
+  {
+    "name":"Feiticeiro Aprendiz",
+    "unitType":"Mágica",
+    "movement":2,
+    "strength":12,
+    "cost":50,
+    "requiredTech":"Arcanismo",
+    "obsoleteTech":"Magia Armada",
+    "requiredResource":"Cristais de Energia",
+    "uniques":[],
+    "attackSound":"whoosh",
+    "civilopediaText":[
+      {
+        "text":"Jovens que, após contato com Cristais de Energia, adquiriram habilidades sobre-humans e elementais."
+      }
+    ]
   }
 ]
