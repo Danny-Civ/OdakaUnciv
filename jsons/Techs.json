@@ -9,7 +9,7 @@
     "techs": [
       {
         "name": "Arcanismo",
-        "row": 8,
+        "row": 6,
         "prerequisites": [
           "Masonry",
           "The Wheel"
