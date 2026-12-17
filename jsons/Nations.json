@@ -47,5 +47,32 @@
       "Moriyama",
       "Kagemori"
     ]
+  },
+  {
+    "name": "Império Pirata",
+    "leaderName": "Imperatriz Pirata",
+    "adjective": [
+      "Pirata"
+    ],
+    "perferredVictoryType": "Domination",
+    "startIntroPart1": "",
+    "startIntroPart2": "",
+    "declaringWar": "",
+    "attacked": "",
+    "defeated": "",
+    "introduction": "",
+    "neutralHello": "",
+    "hateHello": "",
+    "tradeRequest": "",
+    "outerColor":[0, 0, 0],
+    "innerColor":[255, 255, 255],
+    
+    "cities":[
+      "Cidade do Ouro",
+      "Grande Porto",
+      "Agua Fresca",
+      "Litoral Alegre",
+      "Bar de Todos"
+    ]
   }
 ]
