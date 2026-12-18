@@ -214,5 +214,25 @@
         "text":"Jovens que, após contato com Cristais de Energia, adquiriram habilidades sobre-humans e elementais."
       }
     ]
+  },
+  {
+    "name":"Junco Armado",
+    "unitType":"Melee Water",
+    "replaces":"Privateer",
+    "uniqueTo":"Império Pirata",
+    "movement":5,
+    "strength":28,
+    "cost":220,
+    "requiredTech":"Navigation",
+    "obsoleteTech":"Combustion",
+    "upgradesTo":"Destroyer",
+    "promotions":["[Privateer] ability","Coastal Raider I","Supply","Coastal Raider II"],
+    "uniques":[],
+    "attackSound":"cannon",
+    "civilopediaText":[
+      {
+        "text":""
+      }
+    ]
   }
 ]
