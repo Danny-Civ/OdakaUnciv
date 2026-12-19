@@ -219,7 +219,7 @@
     "name":"Junco Armado",
     "unitType":"Melee Water",
     "replaces":"Privateer",
-    "uniqueTo": "Xogunato Pirata",
+    "uniqueTo": "Império Pirata",
     "movement":5,
     "strength":28,
     "cost":220,
