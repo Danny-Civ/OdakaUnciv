@@ -11,16 +11,16 @@ NationIcons/Império Pirata
   orig: 100, 100
   offset: 0, 0
   index: -1
-NationIcons/Império de Odaka
+NationIcons/Xogunato de Odaka
   rotate: false
-  xy: 1152, 312
+  xy: 1044, 96
   size: 100, 100
   orig: 100, 100
   offset: 0, 0
   index: -1
 ReligionIcons/Polyemos
   rotate: false
-  xy: 1044, 96
+  xy: 1152, 312
   size: 100, 100
   orig: 100, 100
   offset: 0, 0
