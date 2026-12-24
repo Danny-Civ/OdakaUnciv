@@ -54,8 +54,7 @@
     "adjective": [
       "Pirata"
     ],
-    "perferredVictoryType": "Domination",
-    "perferredVictoryType": "Domination",
+    "preferredVictoryType": "Domination",
     "startIntroPart1": "Olá, jovem lider, espero que podemos prosperar e que uso de nossos navios em suas cidades não seja necessário.",
     "startIntroPart2": "Espero que voc não passe a ser um verme para nosso grande império. E com isso, minhas boas vindas.",
     "declaringWar": "Vocês não passam de vermes insignificantes, preparese para ter suas cidades saqueadas e sua nacão em pedasos!",
@@ -65,6 +64,13 @@
     "neutralHello": "Saúde, pequeno lider.",
     "hateHello": "O que queres, verme?",
     "tradeRequest": "Creio que nossa oferta possa lhe interesar, pequeno lider.",
+
+    "uniqueName": "Influência dos Corsários",
+"uniqueText": "Os presentes de ouro enviados aos Estados-Cidade geram +100% de influência. As missões dos Estados-Cidade também concedem o dobro de influência.",
+
+"uniques": [
+  "Gifts of Gold to City-States generate [+100]% more Influence"
+],
 
     "outerColor":[0, 0, 0],
     "innerColor":[255, 255, 255],
