@@ -66,7 +66,7 @@
     "tradeRequest": "Creio que nossa oferta possa lhe interesar, pequeno lider.",
 
     "uniqueName": "Influência dos Corsários",
-"uniqueText": "Barcos de pesca: +2 de Ouro.\nUnidades navais de combate corpo a corpo recebem a promoção Grupo de Desembargo.",
+"uniqueText": "Barcos de pesca: +2 de Ouro.\nUnidades navais e terrestres de combate corpo a corpo recebem a promoção Grupo de Desembargo ou Amfibio.",
 "uniques": [
   "[+2 Gold] from [Fishing Boats] tiles [in all cities]",
   "All newly-trained [Melee Water] units [in all cities] receive the [Landing Party] promotion",
