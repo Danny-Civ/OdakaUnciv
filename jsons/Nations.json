@@ -66,10 +66,10 @@
     "tradeRequest": "Creio que nossa oferta possa lhe interesar, pequeno lider.",
 
     "uniqueName": "Influência dos Corsários",
-"uniqueText": "Os presentes de ouro enviados aos Estados-Cidade geram +100% de influência. As missões dos Estados-Cidade também concedem o dobro de influência.",
-
+"uniqueText": "Barcos de pesca: +2 de Ouro.\nUnidades navais de combate corpo a corpo recebem a promoção Grupo de Desembargo.",
 "uniques": [
-  "Gifts of Gold to City-States generate [+100]% more Influence"
+  "[+2 Gold] from [Fishing Boats] tiles [in all cities]",
+  "All newly-trained [Melee Water] units [in all cities] receive the [Landing Party] promotion"
 ],
 
     "outerColor":[0, 0, 0],
@@ -80,7 +80,9 @@
       "Grande Porto",
       "Agua Fresca",
       "Litoral Alegre",
-      "Bar de Todos"
+      "Bar de Todos",
+      "Toca do Lobo",
+      "Boca da Baleia"
     ]
   }
 ]
