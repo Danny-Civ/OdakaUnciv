@@ -69,7 +69,9 @@
 "uniqueText": "Barcos de pesca: +2 de Ouro.\nUnidades navais de combate corpo a corpo recebem a promoção Grupo de Desembargo.",
 "uniques": [
   "[+2 Gold] from [Fishing Boats] tiles [in all cities]",
-  "All newly-trained [Melee Water] units [in all cities] receive the [Landing Party] promotion"
+  "All newly-trained [Melee Water] units [in all cities] receive the [Landing Party] promotion",
+  "All newly-trained [Gunpowder] units [in all cities] receive the [Amphibious] promotion",
+  "All newly-trained [Sword] units [in all cities] receive the [Amphibious] promotion"
 ],
 
     "outerColor":[0, 0, 0],
